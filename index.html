@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover skincare, makeup and haircare favourites at GlowCart Beauty.">
+  <title>GlowCart Beauty — Discover Beauty. Shop Smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">YOUR BEAUTY DISCOVERY DESTINATION</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GlowCart Beauty home"><span class="brand-mark">G</span><span>glowcart<span class="brand-light"> beauty</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#about">Our story</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-cta" href="#shop">Explore products <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE MORE GLOW, EVERY DAY</p>
+        <h1>Find your next<br><em>beauty favourite.</em></h1>
+        <p class="hero-text">Thoughtful finds across skincare, makeup and haircare — all in one lovely place.</p>
+        <a class="button button-dark" href="#shop">Explore the edit <span>→</span></a>
+        <div class="hero-note"><span class="sparkle">✳</span> Curated discoveries. Easy shopping.</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract blush and cream beauty-inspired shapes">
+        <div class="sun-disc"></div><div class="arch arch-one"></div><div class="arch arch-two"></div>
+        <div class="hero-sticker">THE<br>GLOW<br>EDIT <span>✦</span></div>
+        <div class="hero-caption">BEAUTY, YOUR WAY</div>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Shop categories">
+      <a href="#shop" data-jump="Skincare"><span>✧</span> Skincare</a>
+      <a href="#shop" data-jump="Makeup"><span>✿</span> Makeup</a>
+      <a href="#shop" data-jump="Haircare"><span>❋</span> Haircare</a>
+      <a href="#shop" data-jump="Bodycare"><span>♡</span> Bodycare</a>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GLOWCART EDIT</p><h2>Beauty finds to explore</h2></div>
+        <p class="section-side">A fresh little shortlist for your routine.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search products..." aria-label="Search products"></label>
+        <div class="filters" id="filters" aria-label="Filter products">
+          <button class="filter active" data-category="All">All</button>
+          <button class="filter" data-category="Skincare">Skincare</button>
+          <button class="filter" data-category="Makeup">Makeup</button>
+          <button class="filter" data-category="Haircare">Haircare</button>
+          <button class="filter" data-category="Bodycare">Bodycare</button>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No matches yet. Try another search or category.</p>
+      <p class="demo-note">Product cards currently contain demonstration listings. Amazon products and affiliate links will be added after the affiliate account and approved product-data access are ready.</p>
+    </section>
+
+    <section class="editorial" id="about">
+      <div class="editorial-art"><div class="editorial-circle">GLOW<br>ON</div><span class="editorial-star">✳</span></div>
+      <div class="editorial-copy"><p class="eyebrow">A BETTER WAY TO BROWSE</p><h2>Good finds.<br><em>Less searching.</em></h2><p>GlowCart brings beauty discoveries together so you can browse by the things you love — from everyday skincare staples to playful makeup picks.</p><a href="#shop" class="text-link">Browse the collection <span>→</span></a></div>
+    </section>
+
+    <section class="faq" id="faq">
+      <p class="eyebrow">THE DETAILS</p><h2>A quick note before you shop</h2>
+      <div class="faq-row"><strong>How does GlowCart work?</strong><p>We feature beauty products and, once affiliate links are activated, send shoppers to the retailer's website to complete their purchase.</p></div>
+      <div class="faq-row"><strong>Does it cost extra to shop through a link?</strong><p>Affiliate commissions are paid by participating retailers. They generally do not add a separate cost to your purchase.</p></div>
+      <div class="faq-row"><strong>Is GlowCart affiliated with Amazon?</strong><p>GlowCart is an independent concept website. It is not endorsed by Amazon. Any required affiliate disclosure will be displayed clearly before affiliate links go live.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>glowcart<span class="brand-light"> beauty</span></span></a>
+    <p>Discover Beauty. Shop Smarter.</p>
+    <small>© <span id="year"></span> GlowCart Beauty. All rights reserved.</small>
+    <small class="disclosure">Affiliate disclosure: This website may earn commissions from qualifying purchases after affiliate links are activated.</small>
+  </footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
